@@ -1,0 +1,4 @@
+.vscode/
+/bin/
+/local-ressources/
+.env

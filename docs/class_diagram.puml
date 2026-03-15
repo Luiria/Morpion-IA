@@ -1,0 +1,35 @@
+@startuml schema
+
+title AI Tic-Tac-Toe - Class Diagram overview
+
+class Board {
+  - char[][] grid
+  + void display()
+}
+
+interface IAServiceInterface {
+  + String askAi(String prompt)
+}
+
+class AiService {
+  - String API_KEY
+  + String askAi(String prompt)
+}
+
+class GameEngine {
+  + void play()
+  + void playerTurn()
+  + void aiTurn()
+}
+
+class App {
+- Board board
+  + main(String[] args)
+}
+
+IAServiceInterface <|.. AiService
+GameEngine --> Board
+GameEngine --> IAServiceInterface
+App --> GameEngine
+
+@enduml
