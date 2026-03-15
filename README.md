@@ -7,6 +7,22 @@ A console-based Tic-Tac-Toe game written in Java where the player competes again
 
 The application demonstrates clean architecture, API integration, prompt engineering, and JSON processing.
 
+## Table of Contents
+
+- [AI Tic-Tac-Toe – Java Console Game with Generative AI](#ai-tic-tac-toe--java-console-game-with-generative-ai)
+  - [Table of Contents](#table-of-contents)
+  - [Demo](#demo)
+  - [Features](#features)
+  - [Running the Project](#running-the-project)
+  - [Tech Stack](#tech-stack)
+  - [Architecture Overview](#architecture-overview)
+    - [Board](#board)
+    - [IAServiceInterface](#iaserviceinterface)
+    - [AiService](#aiservice)
+    - [GameEngine](#gameengine)
+    - [Main](#main)
+  - [Concepts Demonstrated](#concepts-demonstrated)
+  - [Future Improvements](#future-improvements)
 ---
 
 ## Demo
@@ -27,6 +43,33 @@ The user plays **X** and the AI plays **O**.
 - Clean object-oriented architecture
 
 --- 
+
+## Running the Project
+
+**Clone the repository**
+```bash
+git clone https://github.com/Luiria/Morpion-IA.git
+```
+
+**Set up the environment**
+
+The project uses a generative AI API (Groq).
+You need to provide your API key in a .env file or directly in AiService.java (not recommended).
+
+Example .env file:
+```bash
+API_KEY=YOUR_API_KEY_HERE
+```
+
+**Compile**
+```bash
+javac -d bin -sourcepath src App.java
+```
+
+**Run**
+```bash
+java -cp bin App
+```
 
 ## Tech Stack
 
@@ -65,7 +108,7 @@ Symbols used
 
 ---
 
-## IAServiceInterface
+### IAServiceInterface
 
 Defines the contract used to communicate with an AI system.
 
@@ -73,7 +116,7 @@ This abstraction makes it easy to switch AI providers without modifying the game
 
 ---
 
-## AiService
+### AiService
 
 Handles the communication with the generative AI API.
 
@@ -82,7 +125,7 @@ Responsibilities:
 - create the JSON request
 - send HTTP requests using HttpClient
 
-## GameEngine
+### GameEngine
 
 Controls the game loop.
 
@@ -96,7 +139,7 @@ Responsibilities:
 
 ---  
 
-## Main
+### Main
 
 Entry point of the program.
 
@@ -104,36 +147,6 @@ Responsibilities
 
 - initialize services
 - start the game engine
-
-## Running the Project
-
-**Clone the repository**
-```bash
-git clone https://github.com/Luiria/Morpion-IA.git
-```
-
-**Set up the environment**
-
-The project uses a generative AI API (Groq).
-You need to provide your API key in a .env file or directly in AiService.java (not recommended).
-
-Example .env file:
-```bash
-API_KEY=YOUR_API_KEY_HERE
-```
-
-**Compile**
-```bash
-javac -d bin -sourcepath src App.java
-```
-
-**Run**
-```bash
-java -cp bin App
-```
-
-
-
 
 --- 
 
