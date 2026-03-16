@@ -13,6 +13,7 @@ The application demonstrates clean architecture, API integration, prompt enginee
   - [Table of Contents](#table-of-contents)
   - [Demo](#demo)
   - [Features](#features)
+  - [Prerequisites](#prerequisites)
   - [Running the Project](#running-the-project)
   - [Tech Stack](#tech-stack)
   - [Architecture Overview](#architecture-overview)
@@ -44,6 +45,13 @@ The user plays **X** and the AI plays **O**.
 
 --- 
 
+## Prerequisites
+
+- Java 17+
+- Groq API key
+  
+---
+
 ## Running the Project
 
 **Clone the repository**
@@ -62,14 +70,25 @@ API_KEY=YOUR_API_KEY_HERE
 ```
 
 **Compile**
+
+*Windows*
 ```bash
-javac -d bin -sourcepath src App.java
+javac -cp "lib/*" -d bin -sourcepath src src/App.java
 ```
 
 **Run**
+
+*Windows*
 ```bash
-java -cp bin App
+windows
+java -cp "bin;lib/*" App
 ```
+
+*Mac / Linux*
+```bash
+java -cp "bin:lib/*" App
+```
+
 
 ## Tech Stack
 
